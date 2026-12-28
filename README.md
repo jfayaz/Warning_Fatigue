@@ -1,5 +1,9 @@
 # Notebooks for "Does the apparent cry-wolf effect of storm warnings reflect learning or place?"
 
+Please download the repository from the following Dropbox link:
+
+    https://www.dropbox.com/scl/fo/8tb0bnnzf1b78azhl92bn/AEaqRbmXyL1E27IU9LiBsV4?rlkey=d5etko4g4ir2suoqa4p9of6ce&dl=0
+
 Each notebook recreates one figure or table of the paper, or a few that share the same models. It holds all the code that it uses and runs on its own, in any order. `00_data_exploration.ipynb` shows the data before any model is fitted.
 
 ## Folders
